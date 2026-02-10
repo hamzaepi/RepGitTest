@@ -1,0 +1,10 @@
+# Ignorer les exécutables
+/bienvenue
+
+# Ignorer les fichiers objets
+*.o
+*.obj
+
+# Ignorer les fichiers de compilation temporaires
+*~
+*.out
